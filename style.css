@@ -515,7 +515,6 @@ body::after {
 }
 
 .sec-head h2,
-.split-copy h2,
 .contact h2 {
     font-family: var(--font-head);
     font-size: clamp(1.75rem, 3.6vw, 2.9rem);
@@ -923,35 +922,8 @@ body::after {
 .feature-link.muted:hover { color: var(--text); }
 
 /* ==========================================================================
-   FREELANCE SPLIT
+   STACK CARDS
    ========================================================================== */
-
-.split {
-    display: grid;
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-    gap: clamp(2rem, 5vw, 3.5rem);
-    align-items: start;
-}
-
-.steps { margin: 2.25rem 0 0; display: flex; flex-direction: column; gap: 1.35rem; }
-.steps li { display: flex; gap: 1rem; align-items: flex-start; }
-.step-n {
-    flex-shrink: 0;
-    display: grid;
-    place-items: center;
-    width: 34px;
-    height: 34px;
-    border-radius: 9px;
-    border: 1px solid var(--line-strong);
-    background: rgba(255, 255, 255, 0.03);
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    color: var(--accent);
-}
-.steps h3 { font-family: var(--font-head); font-size: 1rem; font-weight: 600; margin-bottom: 0.2rem; letter-spacing: -0.01em; }
-.steps p { font-size: 0.89rem; color: var(--text-dim); }
-
-.split-side { display: flex; flex-direction: column; gap: 1rem; }
 
 .side-card {
     padding: 1.5rem 1.4rem;
@@ -1259,7 +1231,6 @@ body::after {
     .pillars { grid-template-columns: 1fr; }
     .cards-3 { grid-template-columns: repeat(2, 1fr); }
     .life-card:last-child { grid-column: 1 / -1; }
-    .split { grid-template-columns: 1fr; }
     .stat-bar { grid-template-columns: repeat(2, 1fr); }
 }
 
@@ -1333,7 +1304,7 @@ body::after {
 
 
 /* ==========================================================================
-   FREELANCE: skill keyword cards
+   STACK: skill keyword cards
    ========================================================================== */
 
 .side-card-accent {

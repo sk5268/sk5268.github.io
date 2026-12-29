@@ -43,9 +43,7 @@ who actually reads.
    Followed by a **small-friction strip** (Send2TV, gtasks-win): deliberately minor
    tools that show the threshold for building something is low. The point isn't that
    they're impressive, it's that the friction was real and nobody had removed it.
-4. **Freelance**: how an end-to-end engagement runs, with agent-orchestration and
-   AWS keyword cards. No process promises: just the stack, and the practical details
-   (location, overlap, engagement shape).
+4. **Stack**: keyword cards for agent orchestration, AWS and the rest.
 5. **Beyond the terminal**: karate, the bike, the flute, and the odd facts.
 6. **Contact**: LinkedIn and GitHub. There is intentionally no public email address.
 

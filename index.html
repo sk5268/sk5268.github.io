@@ -117,7 +117,7 @@
                 <nav class="nav-links" id="nav-links" aria-label="Sections">
                     <a href="#focus">Focus</a>
                     <a href="#work">Work</a>
-                    <a href="#freelance">Freelance</a>
+                    <a href="#stack">Stack</a>
                     <a href="#beyond">Beyond code</a>
                 </nav>
 
@@ -174,7 +174,7 @@
                         <p class="lede lede-2">
                             It's <em>shipped work, not notebook work</em>. Two apps live on Google Play,
                             1,600+ installs across my dev tools. When a problem needs a whole product I
-                            freelance the full stack: backend, frontend, and the AWS plumbing that keeps
+                            build the full stack: backend, frontend, and the AWS plumbing that keeps
                             it up.
                         </p>
 
@@ -355,7 +355,7 @@
                             </div>
                             <h3>End-to-end platforms, shipped</h3>
                             <p>
-                                On contract I take an idea all the way: data model, API, frontend, and the
+                                I take an idea all the way: data model, API, frontend, and the
                                 deploy. I've run backends, wired up frontends, and kept it all standing on
                                 AWS, including the unglamorous parts nobody puts on a slide.
                             </p>
@@ -824,127 +824,61 @@
                 </div>
             </section>
 
-            <!-- ============ FREELANCE ============ -->
-            <section class="section section-alt" id="freelance">
+            <!-- ============ STACK ============ -->
+            <section class="section section-alt" id="stack">
                 <div class="wrap">
-                    <div class="split">
-                        <div class="split-copy reveal">
-                            <p class="kicker">03 / Freelance</p>
-                            <h2>I also build the whole thing, end to end.</h2>
-                            <p class="sub">
-                                Sometimes a small model isn't the answer and someone just needs the
-                                platform to exist. I take those on too, from the first schema to the
-                                deployed URL, including the agent layer that does the actual work.
-                            </p>
+                    <header class="sec-head reveal">
+                        <p class="kicker">03 / Stack</p>
+                        <h2>What I work with.</h2>
+                    </header>
 
-                            <ol class="steps">
-                                <li>
-                                    <span class="step-n">01</span>
-                                    <div>
-                                        <h3>Scope &amp; data model</h3>
-                                        <p>Work out what the thing actually is before writing code. Usually the cheapest week of the project.</p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <span class="step-n">02</span>
-                                    <div>
-                                        <h3>Backend, APIs &amp; agents</h3>
-                                        <p>Services, auth, queues, and the database. Plus the LLM and multi-agent layer on top: tool calling, MCP servers, retrieval, and orchestration that degrades gracefully instead of hanging.</p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <span class="step-n">03</span>
-                                    <div>
-                                        <h3>Frontend</h3>
-                                        <p>Interfaces people can use without a walkthrough, responsive by default.</p>
-                                    </div>
-                                </li>
-                                <li>
-                                    <span class="step-n">04</span>
-                                    <div>
-                                        <h3>AWS &amp; operations</h3>
-                                        <p>EC2, S3, RDS, SageMaker, containers, pipelines, TLS, backups, and monitoring. Plus the bit everyone forgets: token cost, latency, and what happens when the model call fails at 2am.</p>
-                                    </div>
-                                </li>
-                            </ol>
-
-                            <div class="cta-row">
-                                <a
-                                    class="btn btn-primary"
-                                    href="https://www.linkedin.com/in/srimadhava-khandavilli/"
-                                    target="_blank"
-                                    rel="noopener"
-                                    >Start a conversation</a
-                                >
-                                <a
-                                    class="btn btn-outline"
-                                    href="https://github.com/sk5268"
-                                    target="_blank"
-                                    rel="noopener"
-                                    >Read the code first</a
-                                >
-                            </div>
+                    <div class="cards-3">
+                        <div class="side-card side-card-accent reveal">
+                            <h3 class="side-title">Agent orchestration &amp; LLM systems</h3>
+                            <ul class="key-list">
+                                <li>LangChain</li>
+                                <li>LangGraph</li>
+                                <li>Multi-agent systems</li>
+                                <li>Agentic workflows</li>
+                                <li>MCP servers</li>
+                                <li>Tool / function calling</li>
+                                <li>LLM APIs</li>
+                                <li>RAG &amp; vector search</li>
+                                <li>Prompt engineering</li>
+                                <li>Evals &amp; tracing</li>
+                                <li>OpenAI · Anthropic · Bedrock</li>
+                                <li>GPU &amp; CPU inference</li>
+                            </ul>
                         </div>
 
-                        <aside class="split-side reveal">
-                            <div class="side-card side-card-accent">
-                                <h3 class="side-title">Agent orchestration &amp; LLM systems</h3>
-                                <ul class="key-list">
-                                    <li>LangChain</li>
-                                    <li>LangGraph</li>
-                                    <li>Multi-agent systems</li>
-                                    <li>Agentic workflows</li>
-                                    <li>MCP servers</li>
-                                    <li>Tool / function calling</li>
-                                    <li>LLM APIs</li>
-                                    <li>RAG &amp; vector search</li>
-                                    <li>Prompt engineering</li>
-                                    <li>Evals &amp; tracing</li>
-                                    <li>OpenAI · Anthropic · Bedrock</li>
-                                    <li>GPU &amp; CPU inference</li>
-                                </ul>
-                            </div>
+                        <div class="side-card reveal">
+                            <h3 class="side-title">AWS &amp; platform</h3>
+                            <ul class="key-list">
+                                <li>EC2</li>
+                                <li>S3</li>
+                                <li>RDS</li>
+                                <li>SageMaker</li>
+                                <li>Lambda</li>
+                                <li>Bedrock</li>
+                                <li>CloudFront</li>
+                                <li>Route&nbsp;53</li>
+                                <li>Docker</li>
+                                <li>IAM</li>
+                                <li>GitHub Actions</li>
+                                <li>Nginx</li>
+                            </ul>
+                        </div>
 
-                            <div class="side-card">
-                                <h3 class="side-title">AWS &amp; platform</h3>
-                                <ul class="key-list">
-                                    <li>EC2</li>
-                                    <li>S3</li>
-                                    <li>RDS</li>
-                                    <li>SageMaker</li>
-                                    <li>Lambda</li>
-                                    <li>Bedrock</li>
-                                    <li>CloudFront</li>
-                                    <li>Route&nbsp;53</li>
-                                    <li>Docker</li>
-                                    <li>IAM</li>
-                                    <li>GitHub Actions</li>
-                                    <li>Nginx</li>
-                                </ul>
-                            </div>
-
-                            <div class="side-card">
-                                <h3 class="side-title">Everything else</h3>
-                                <ul class="stack-list">
-                                    <li><span>Languages</span><em>Python · TypeScript · Kotlin · C#</em></li>
-                                    <li><span>Backend</span><em>FastAPI · Flask · Node · Celery</em></li>
-                                    <li><span>Data</span><em>PostgreSQL · Redis · SQLite · pgvector</em></li>
-                                    <li><span>Models</span><em>PyTorch · HF Transformers · llama.cpp · GGUF</em></li>
-                                    <li><span>Frontend</span><em>React · Tailwind · vanilla JS</em></li>
-                                </ul>
-                            </div>
-
-                            <div class="side-card">
-                                <h3 class="side-title">Taking something on</h3>
-                                <ul class="stack-list">
-                                    <li><span>Based</span><em>Hyderabad, India · IST</em></li>
-                                    <li><span>Overlap</span><em>EU, UK, and US mornings</em></li>
-                                    <li><span>Engagements</span><em>Fixed scope or monthly retainer</em></li>
-                                    <li><span>Starts with</span><em>A call, then a written scope</em></li>
-                                    <li><span>Handover</span><em>Repo, docs, and a walkthrough</em></li>
-                                </ul>
-                            </div>
-                        </aside>
+                        <div class="side-card reveal">
+                            <h3 class="side-title">Everything else</h3>
+                            <ul class="stack-list">
+                                <li><span>Languages</span><em>Python · TypeScript · Kotlin · C#</em></li>
+                                <li><span>Backend</span><em>FastAPI · Flask · Node · Celery</em></li>
+                                <li><span>Data</span><em>PostgreSQL · Redis · SQLite · pgvector</em></li>
+                                <li><span>Models</span><em>PyTorch · HF Transformers · llama.cpp · GGUF</em></li>
+                                <li><span>Frontend</span><em>React · Tailwind · vanilla JS</em></li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -1145,8 +1079,8 @@
                     <p class="kicker">05 / Next</p>
                     <h2>If you're building something with AI in it, I'd like to hear about it.</h2>
                     <p class="sub">
-                        I'm open to applied AI and platform engineering roles, and I take on freelance
-                        builds end to end. Recruiters: my GitHub is the real CV.
+                        I'm open to applied AI and platform engineering roles.
+                        Recruiters: my GitHub is the real CV.
                     </p>
                     <div class="cta-row center">
                         <a
